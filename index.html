@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SVHEC Toppr</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div id="nameSection">
+            <h1>🎓 Welcome!</h1>
+
+            <p class="subtitle">
+                Let's find out who you are.
+            </p>
+
+            <label for="nameInput">What is your name?</label>
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Enter your name"
+            >
+
+            <button onclick="showResult()">
+                Continue 🚀
+            </button>
+        </div>
+
+
+        <div id="resultSection" class="hidden">
+
+            <div class="trophy">🏆</div>
+
+            <h1>Congratulations!</h1>
+
+            <h2 id="userName"></h2>
+
+            <p class="toppr">
+                YoU ARE A TOPPR OF THE SVHEC
+            </p>
+
+            <button onclick="goBack()">
+                Try Again
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
